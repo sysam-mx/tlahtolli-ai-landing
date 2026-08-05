@@ -16,7 +16,7 @@
     ],
     "titleStart": "Practice vocabulary in",
     "titleEnd": "with an AI tutor",
-    "subtitle": "Choose a topic → practice by text or voice → get corrections and improve in minutes.",
+    "subtitle": "Choose a topic → practice by text or pronunciation → get corrections and improve in minutes.",
     "ctaStart": "Try free now",
     "ctaVideo": "See how it works",
     "screenshotAlt": "tlahtolli.ai AI Tutor practicing vocabulary"
@@ -54,8 +54,8 @@
         "description": "Translate words and phrases by typing. The tutor corrects you instantly with clear feedback and examples."
       },
       {
-        "name": "Practice with your voice",
-        "description": "Speak with the tutor to practice pronunciation and fluency. Listen, repeat and improve every session."
+        "name": "Practice pronunciation",
+        "description": "Record words and phrases and get detailed pronunciation feedback with accuracy, fluency and completeness scores."
       },
       {
         "name": "Spaced repetition",
@@ -77,7 +77,7 @@
       },
       {
         "name": "Practice with the tutor",
-        "description": "By text or voice, the tutor asks questions, evaluates your answers instantly and gives you clear corrections with examples and audio."
+        "description": "By text or pronunciation, the tutor asks questions, evaluates your answers instantly and gives you clear corrections with examples and audio."
       },
       {
         "name": "Track your progress",
@@ -94,8 +94,8 @@
         "description": "Choose relevant vocabulary for your life: food, travel, work, casual conversations and more."
       },
       {
-        "name": "Text and voice",
-        "description": "Practice by writing or speaking with the tutor. You decide how to train in each session."
+        "name": "Text and pronunciation",
+        "description": "Practice by writing or recording your pronunciation. You decide how to train in each session."
       },
       {
         "name": "Smart repetition",
@@ -125,8 +125,8 @@
         "description": "The tutor asks you questions about each expression and waits for your answer."
       },
       {
-        "name": "Voice mode",
-        "description": "Talk to the tutor using your microphone. Practice pronunciation in real time."
+        "name": "Pronunciation practice",
+        "description": "Record words and phrases with your microphone and get instant, detailed pronunciation feedback."
       },
       {
         "name": "AI corrections",
@@ -186,7 +186,7 @@
         "description": "More power to advance faster and with more control.",
         "features": [
           "Everything in Starter",
-          "Interactive voice mode",
+          "Pronunciation practice",
           "Higher usage capacity",
           "Priority support"
         ]
@@ -257,8 +257,8 @@
         "answer": "You choose the topics that interest you, the system builds your vocabulary list and you practice in an AI-guided chat. The tutor asks questions, evaluates your answers instantly and gives you clear corrections with examples and audio."
       },
       {
-        "question": "Does the free trial include voice?",
-        "answer": "When you create your account you get 15 days free with the text tutor, no card needed. Then, when you choose a plan, you get another 5-day trial with all the plan's features. If you pick Pro or Power, you'll have access to voice mode during that trial."
+        "question": "Does the free trial include pronunciation practice?",
+        "answer": "When you create your account you get 15 days free with the text tutor, no card needed. Then, when you choose a plan, you get another 5-day trial with all the plan's features. If you pick Pro or Power, you'll have access to pronunciation practice during that trial."
       },
       {
         "question": "Do I need a credit card to start?",

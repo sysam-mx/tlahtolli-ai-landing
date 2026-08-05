@@ -16,7 +16,7 @@
     ],
     "titleStart": "Práctica vocabulario en",
     "titleEnd": "con un tutor de IA",
-    "subtitle": "Elige un tema → practica por texto o por voz → recibe correcciones y mejora en minutos.",
+    "subtitle": "Elige un tema → practica por texto o pronunciación → recibe correcciones y mejora en minutos.",
     "ctaStart": "Probar gratis ahora",
     "ctaVideo": "Ver cómo funciona",
     "screenshotAlt": "Tutor AI de tlahtolli.ai practicando vocabulario"
@@ -38,7 +38,7 @@
     "screenshotAlt": "Tutor de IA de tlahtolli.ai en acción",
     "highlights": [
       { "name": "Practica escribiendo", "description": "Traduce palabras y frases escribiendo. El tutor te corrige al instante con feedback claro y ejemplos." },
-      { "name": "Practica con tu voz", "description": "Habla con el tutor para practicar pronunciación y fluidez. Escucha, repite y mejora en cada sesión." },
+      { "name": "Practica pronunciación", "description": "Graba palabras y frases y recibe feedback detallado de pronunciación con puntuaciones de precisión, fluidez y completitud." },
       { "name": "Repetición espaciada", "description": "Las palabras que fallas vuelven a aparecer en el momento justo para que las memorices a largo plazo." }
     ]
   },
@@ -48,7 +48,7 @@
     "steps": [
       { "name": "Elige tu idioma", "description": "Inglés, portugués, francés, alemán y italiano disponibles hoy. Cambia de idioma cuando quieras sin perder tu progreso." },
       { "name": "Selecciona tus temas", "description": "Comida, viajes, trabajo, conversaciones casuales y más. Elige los temas que se ajustan a tu vida diaria y genera tu lista de vocabulario." },
-      { "name": "Practica con el tutor", "description": "Por texto o por voz, el tutor te hace preguntas, evalúa tus respuestas al instante y te da correcciones claras con ejemplos y audio." },
+      { "name": "Practica con el tutor", "description": "Por texto o pronunciación, el tutor te hace preguntas, evalúa tus respuestas al instante y te da correcciones claras con ejemplos y audio." },
       { "name": "Mide tu avance", "description": "Consulta tu racha, aciertos, errores, calendario de actividad y ranking semanal. Todo lo que necesitas para ver tu progreso real." }
     ]
   },
@@ -57,7 +57,7 @@
     "subtitle": "Una plataforma completa que combina inteligencia artificial, personalización y métricas para que tu práctica sea efectiva desde el primer día.",
     "features": [
       { "name": "Selección por temas", "description": "Elige vocabulario relevante para tu vida: comida, viajes, trabajo, conversaciones casuales y más." },
-      { "name": "Texto y voz", "description": "Practica escribiendo o hablando con el tutor. Tú decides cómo quieres entrenar en cada sesión." },
+      { "name": "Texto y pronunciación", "description": "Practica escribiendo o grabando tu pronunciación. Tú decides cómo quieres entrenar en cada sesión." },
       { "name": "Repetición inteligente", "description": "Las palabras que fallas vuelven a aparecer en el momento justo. Así memorizas a largo plazo sin estudiar de más." },
       { "name": "Multi-idioma", "description": "Inglés, portugués, francés, alemán y italiano. Más idiomas próximamente." },
       { "name": "Estadísticas reales", "description": "Racha de práctica, aciertos, errores, calendario de actividad y ranking semanal por temas." },
@@ -70,7 +70,7 @@
     "screenshotAlt": "Sesión de práctica con el tutor AI de tlahtolli.ai",
     "subFeatures": [
       { "name": "Preguntas guiadas", "description": "El tutor te hace preguntas sobre cada expresión y espera tu respuesta." },
-      { "name": "Modo voz", "description": "Habla con el tutor usando tu micrófono. Practica pronunciación en tiempo real." },
+      { "name": "Práctica de pronunciación", "description": "Graba palabras y frases con tu micrófono y recibe feedback instantáneo y detallado de pronunciación." },
       { "name": "Correcciones con IA", "description": "Cada respuesta recibe evaluación instantánea con feedback claro y ejemplos." },
       { "name": "Audio integrado", "description": "Escucha la pronunciación correcta de cada ejemplo para entrenar tu oído." },
       { "name": "Aciertos y errores", "description": "El tutor registra cada respuesta para que veas tu tasa de éxito y sepas qué reforzar." },
@@ -101,7 +101,7 @@
       "pro": {
         "name": "Pro",
         "description": "Más potencia para avanzar más rápido y con más control.",
-        "features": ["Todo lo de Starter", "Modo voz interactivo", "Mayor capacidad de uso", "Soporte prioritario"]
+        "features": ["Todo lo de Starter", "Práctica de pronunciación", "Mayor capacidad de uso", "Soporte prioritario"]
       },
       "power": {
         "name": "Power",
@@ -137,7 +137,7 @@
     "title": "Preguntas frecuentes",
     "items": [
       { "question": "¿Cómo funciona tlahtolli.ai?", "answer": "Eliges los temas que te interesan, el sistema arma tu lista de vocabulario y practicas en un chat guiado por IA. El tutor te pregunta, evalúa tus respuestas al instante y te da correcciones claras con ejemplos y audio." },
-      { "question": "¿La prueba gratuita incluye voz?", "answer": "Al crear tu cuenta obtienes 15 días gratis con el tutor por texto, sin tarjeta. Después, al elegir un plan, tienes otros 5 días de prueba con todas las funciones del plan. Si eliges Pro o Power, tendrás acceso al modo voz durante esa prueba." },
+      { "question": "¿La prueba gratuita incluye práctica de pronunciación?", "answer": "Al crear tu cuenta obtienes 15 días gratis con el tutor por texto, sin tarjeta. Después, al elegir un plan, tienes otros 5 días de prueba con todas las funciones del plan. Si eliges Pro o Power, tendrás acceso a la práctica de pronunciación durante esa prueba." },
       { "question": "¿Necesito tarjeta de crédito para empezar?", "answer": "No. Creas tu cuenta y obtienes 15 días gratis con el tutor por texto sin tarjeta. Cuando decidas elegir un plan, se requiere método de pago, pero tendrás 5 días de prueba gratis con todas las funciones del plan antes de que se realice el cobro." },
       { "question": "¿Puedo elegir qué estudiar?", "answer": "Sí. Seleccionas tus temas (viajes, trabajo, comida, etc.) y ajustas la sesión. El sistema genera tu lista al instante y puedes regenerarla cuando quieras." },
       { "question": "¿Qué idiomas están disponibles?", "answer": "Hoy puedes practicar inglés, portugués, francés, alemán, italiano y náhuatl. Puedes cambiar de idioma en cualquier momento sin perder tu progreso. Más idiomas próximamente." },
