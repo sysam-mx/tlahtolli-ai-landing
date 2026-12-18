@@ -1,0 +1,25 @@
+# Dev stack for this repo alone: Next.js dev server with hot-reload.
+#
+# The whole-project stack (sysam-agents/projects/tlahtolliai/docker-compose.dev.yml)
+# `include`s this file, so every service name carries the `landing-` prefix and
+# both levels compose without collisions. Ports: docs/ports.md (4104).
+name: tlahtolliai-landing-dev
+
+services:
+  landing:
+    image: node:22
+    working_dir: /app
+    volumes:
+      - .:/app
+      - landing-node-modules:/app/node_modules
+      - landing-next-cache:/app/.next
+    environment:
+      COREPACK_ENABLE_DOWNLOAD_PROMPT: "0"
+    command: sh -c "yarn install --frozen-lockfile --network-concurrency 8 && yarn dev -p 3003"
+    ports:
+      - "127.0.0.1:4104:3003"
+    tty: true
+
+volumes:
+  landing-node-modules:
+  landing-next-cache:

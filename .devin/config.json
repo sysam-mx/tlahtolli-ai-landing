@@ -1,0 +1,21 @@
+{
+  "requiredPlugins": [
+    {
+      "source": "git-subdir",
+      "url": "https://github.com/sysam-mx/sysam-agents.git",
+      "path": "plugins/tlahtolliai"
+    }
+  ],
+  "permissions": {
+    "allow": [
+      "mcp__github__*",
+      "mcp__jira__*",
+      "mcp__postgres-tlahtolliai-api__*",
+      "mcp__postgres-tlahtolliai-auth__*"
+    ],
+    "ask": [
+      "mcp__aws-tlahtolliai__*",
+      "mcp__stripe-tlahtolliai__*"
+    ]
+  }
+}
