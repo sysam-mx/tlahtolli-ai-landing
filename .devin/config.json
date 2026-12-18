@@ -1,5 +1,11 @@
 {
-  "requiredPlugins": ["sysam-mx/sysam-agents#plugins/tlahtolliai"],
+  "requiredPlugins": [
+    {
+      "source": "git-subdir",
+      "url": "https://github.com/sysam-mx/sysam-agents.git",
+      "path": "plugins/tlahtolliai"
+    }
+  ],
   "permissions": {
     "allow": [
       "mcp__github__*",
