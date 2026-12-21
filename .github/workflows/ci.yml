@@ -34,6 +34,9 @@ jobs:
           node-version: 22
           cache: yarn
       - run: yarn install --frozen-lockfile
+      # next-env.d.ts (image/asset module types) is gitignored and generated
+      # by Next; each job starts clean, so generate it before tsc.
+      - run: yarn next typegen
       - run: yarn tsc --noEmit
 
   build:
