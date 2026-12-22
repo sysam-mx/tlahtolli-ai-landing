@@ -50,7 +50,6 @@
       "mcp__vercel__get_domain_project_domains",
       "mcp__vercel__get_domain_verification_record",
       "mcp__vercel__get_domains_records_by_record_id",
-      "mcp__vercel__get_drain",
       "mcp__vercel__get_drive",
       "mcp__vercel__get_firewall_config",
       "mcp__vercel__get_flag",
@@ -59,7 +58,6 @@
       "mcp__vercel__get_git_deployment_context",
       "mcp__vercel__get_global_config",
       "mcp__vercel__get_global_config_backup",
-      "mcp__vercel__get_global_config_item",
       "mcp__vercel__get_kms_issuer",
       "mcp__vercel__get_microfrontends_config",
       "mcp__vercel__get_microfrontends_config_for_project",
@@ -176,7 +174,6 @@
       "mcp__vercel__list_vercel_ci_task_runs",
       "mcp__vercel__read_access_group",
       "mcp__vercel__read_access_group_project",
-      "mcp__vercel__read_session_file",
       "mcp__vercel__sandbox_desktop_screenshot",
       "mcp__vercel__search_domains",
       "mcp__vercel__search_repo",
@@ -197,7 +194,10 @@
       "mcp__vercel__get_project_env",
       "mcp__vercel__get_shared_env_var",
       "mcp__vercel__list_feature_flag_sdk_keys",
-      "mcp__vercel__list_global_config_tokens"
+      "mcp__vercel__list_global_config_tokens",
+      "mcp__vercel__get_drain",
+      "mcp__vercel__get_global_config_item",
+      "mcp__vercel__read_session_file"
     ]
   }
 }
